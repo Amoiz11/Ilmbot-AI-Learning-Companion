@@ -1,12 +1,7 @@
 # 🤖 IlmBot — AI-Powered Learning Companion
 
 <p align="center">
-  <a href="https://ilmbot-ai-learning-companion.vercel.app">
-    <img src="https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-  </a>
-  <a href="https://ilmbot-ai-learning-companion-production.up.railway.app/docs">
-    <img src="https://img.shields.io/badge/API%20Docs-Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="API Docs" />
-  </a>
+  <img src="https://img.shields.io/badge/Alibaba%20Cloud%20AI%20Hackathon-Pakistan%202026-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white" alt="Alibaba Cloud AI Hackathon Pakistan 2026" />
   <img src="https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
@@ -14,16 +9,9 @@
 
 > **IlmBot** (from Arabic: عِلْم, meaning *"knowledge"*) is a high-performance, full-stack AI learning companion designed to empower students and developers. It combines intelligent multi-turn academic tutoring, a dedicated programming coach, active recall smart revision tools (quizzes & flashcards), and document-grounded multimodal RAG — engineered with enterprise-grade modular architecture.
 
----
+> 🏆 **Hackathon Project:** Built for **The Alibaba Cloud AI Hackathon Pakistan 2026**, hosted by **Alkhidmat Foundation Pakistan** through its **Bano Qabil** program with **Alibaba Cloud** and **Cognix**.
 
-## 🌐 Live Demo & Deployment Links
-
-| Service | URL | Status |
-| :--- | :--- | :--- |
-| **Live Web App (Demo)** | [ilmbot-ai-learning-companion.vercel.app](https://ilmbot-ai-learning-companion.vercel.app) | 🟢 Live |
-| **Production Backend API** | [ilmbot-ai-learning-companion-production.up.railway.app](https://ilmbot-ai-learning-companion-production.up.railway.app) | 🟢 Live |
-| **Interactive API Swagger Docs** | [API Documentation (/docs)](https://ilmbot-ai-learning-companion-production.up.railway.app/docs) | 🟢 Active |
-| **GitHub Source Code** | [Amoiz11/Ilmbot-AI-Learning-Companion](https://github.com/Amoiz11/Ilmbot-AI-Learning-Companion) | 🟢 Verified |
+> **Repository Status:** Maintained as source code only (previous live deployments have been removed). Run locally using the setup guide below.
 
 ---
 
@@ -113,8 +101,6 @@ IlmBot/
 
 ## 🚀 Local Setup
 
-> 💡 **Prefer testing right away without installing locally?** You can access the fully deployed [**Live Web App (Vercel)**](https://ilmbot-ai-learning-companion.vercel.app).
-
 ### Prerequisites
 
 - **Node.js** ≥ 18 and **npm** ≥ 9
@@ -179,7 +165,6 @@ npm run dev
 ```
 
 - **Local Dev Server:** The app will run on your machine at **`http://localhost:5173`** (with backend API at **`http://localhost:8000`**).
-- **Instant Live Demo (No local installation needed):** [**ilmbot-ai-learning-companion.vercel.app**](https://ilmbot-ai-learning-companion.vercel.app)
 
 ---
 
